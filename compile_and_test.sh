@@ -1,0 +1,1 @@
+cargo build --target x86_64-unknown-uefi && cp target/x86_64-unknown-uefi/debug/rustzx-uefi.efi  esp/EFI/BOOT/BOOTX64.EFI && qemu-system-x86_64   -bios /usr/share/ovmf/OVMF.fd   -drive format=raw,file=fat:rw:esp   -display gtk   -net none   -serial stdio
